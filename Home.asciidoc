@@ -1,0 +1,14 @@
+Welcome to the STM32-USB-CDC-Data-Transmission- wiki!
+# STM32-USB-CDC-Data-Transmission
+
+The issue is resolved after connecting with new USB daughter board along with USB Type A Cable. Actually I have seen below reference readme.txt of different controller Board from that I got to know.
+
+STM32Cube_FW_L4_V1.14.0\Projects\NUCLEO-L452RE\Applications\USB_Device\CDC_Standalone\readme.txt
+
+Lesson Learnt:
+1) Need to Verify the USB Board Connection properly 
+2) Need to Read Proper Document Readme.txt 
+
+
+
+
